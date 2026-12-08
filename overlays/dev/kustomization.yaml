@@ -570,7 +570,7 @@ images:
   newTag: sha-01d6f00010788d8b7027242186cbe7021dce3a47
 - name: ghcr.io/welylabs/wely-gateway
   newName: ghcr.io/welylabs/wely-gateway
-  newTag: sha-5b0527ac144252f6cbc648fb6fd551ea8b3a6001
+  newTag: sha-e6544e8e05d69cc380d66a1ed5925af42f56a4af
 - name: ghcr.io/welylabs/wely-notifications
   newName: ghcr.io/welylabs/wely-notifications
   newTag: sha-292f9c8e553d215316204c041a37280eac93d309
